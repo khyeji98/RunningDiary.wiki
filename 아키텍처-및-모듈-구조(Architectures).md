@@ -1,5 +1,3 @@
-# Architecture
-
 RunDiary는 **The Composable Architecture (TCA)** 를 기반으로 설계되어 단방향 데이터 흐름을 보장하고, 테스트 용이성과 상태 관리의 예측 가능성을 높였습니다.
 
 ## 📐 아키텍처 개요
