@@ -1,5 +1,3 @@
-# Troubleshooting & Learnings
-
 개발 과정에서 마주친 주요 기술적 이슈와 해결 과정을 기록합니다.
 
 ## 1. CI/CD: Release 버전을 제대로 가져오지 못하는 문제
